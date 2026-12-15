@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=720&height=64&lines=Hello%2C+I'm+Atsadaphon;Digital+Science+%26+Technology+Student;Python+%7C+Java+%7C+C" alt="ข้อความแนะนำตัวแบบเคลื่อนไหว" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:7B2FF7,100:FF4FD8&height=190&section=header&text=Atsadaphon&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" alt="แบนเนอร์โปรไฟล์ไล่สีฟ้า ม่วง และชมพู" />
 
-### Atsadaphon
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=720&height=64&lines=Digital+Science+%26+Technology+Student;Aspiring+Software+Developer;Python+%7C+Java+%7C+C" alt="ข้อความแนะนำตัวแบบเคลื่อนไหว" />
 
 นักศึกษาสาขาวิทยาการและเทคโนโลยีดิจิทัล  
 สนใจการพัฒนาซอฟต์แวร์และแอปพลิเคชัน พร้อมฝึกสร้างโปรเจกต์เพื่อพัฒนาทักษะจากการลงมือทำ
