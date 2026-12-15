@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=720&height=64&lines=Hello%2C+I'm+Atsadaphon001;Python+%7C+Java+%7C+C;Learning+and+building+with+code" alt="ข้อความแนะนำตัวแบบเคลื่อนไหว" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=720&height=64&lines=Hello%2C+I'm+Atsadaphon;Digital+Science+%26+Technology+Student;Python+%7C+Java+%7C+C" alt="ข้อความแนะนำตัวแบบเคลื่อนไหว" />
 
-### นักพัฒนาซอฟต์แวร์ที่กำลังเรียนรู้และลงมือสร้าง
+### Atsadaphon
 
-สนใจการเขียนโปรแกรมและพัฒนาซอฟต์แวร์  
-เรียนรู้ผ่านการฝึกทำโปรเจกต์และทดลองใช้เทคโนโลยีใหม่
+นักศึกษาสาขาวิทยาการและเทคโนโลยีดิจิทัล  
+สนใจการพัฒนาซอฟต์แวร์และแอปพลิเคชัน พร้อมฝึกสร้างโปรเจกต์เพื่อพัฒนาทักษะจากการลงมือทำ
 
 [![GitHub](https://img.shields.io/badge/GitHub-Atsadaphon001-111827?style=for-the-badge&logo=github&logoColor=00D9FF)](https://github.com/Atsadaphon001)
 
@@ -13,18 +13,23 @@
 
 ---
 
+## เป้าหมาย
+
+กำลังต่อยอดทักษะด้านการเขียนโปรแกรมและการพัฒนาแอปพลิเคชัน  
+สนใจโอกาสทำงานหรือร่วมโปรเจกต์ด้านเทคโนโลยี เพื่อเรียนรู้ประสบการณ์จริงและสร้างผลงานที่ใช้งานได้
+
 ## ภาษาโปรแกรม
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
 [![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)](https://en.cppreference.com/w/c)
 
-## Repositories
+## โปรเจกต์และการฝึกปฏิบัติ
 
 | Repository | รายละเอียด |
 | --- | --- |
-| [Atsadaphon-python](https://github.com/Atsadaphon001/Atsadaphon-python) | ตัวอย่าง source code สำหรับรายวิชา Computer Programming ด้วย Python |
-| [MyProfileAppAtsadaphon](https://github.com/Atsadaphon001/MyProfileAppAtsadaphon) | โปรเจกต์แอป Expo สำหรับเริ่มต้นพัฒนาแอปพลิเคชัน |
+| [Atsadaphon-python](https://github.com/Atsadaphon001/Atsadaphon-python) | Source code ประกอบการเรียนรายวิชา Computer Programming ด้วย Python |
+| [MyProfileAppAtsadaphon](https://github.com/Atsadaphon001/MyProfileAppAtsadaphon) | โปรเจกต์เริ่มต้นพัฒนาแอปด้วย Expo และ TypeScript |
 
 ## GitHub Stats
 
